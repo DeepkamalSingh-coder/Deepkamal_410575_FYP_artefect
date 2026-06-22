@@ -1,0 +1,42 @@
+{
+    "student_name": "Deep",
+    "project_title": "Predictive Modelling of Customer Churn Using Machine Learning",
+    "best_model": "Gradient Boosting",
+    "best_threshold": 0.3500000000000001,
+    "sklearn_version": "1.7.2",
+    "numerical_features": [
+        "SeniorCitizen",
+        "tenure",
+        "MonthlyCharges",
+        "TotalCharges"
+    ],
+    "categorical_features": [
+        "gender",
+        "Partner",
+        "Dependents",
+        "PhoneService",
+        "MultipleLines",
+        "InternetService",
+        "OnlineSecurity",
+        "OnlineBackup",
+        "DeviceProtection",
+        "TechSupport",
+        "StreamingTV",
+        "StreamingMovies",
+        "Contract",
+        "PaperlessBilling",
+        "PaymentMethod"
+    ],
+    "dataset_shape": [
+        7043,
+        20
+    ],
+    "final_metrics": {
+        "Model": "Gradient Boosting",
+        "Accuracy": 0.7970191625266146,
+        "Precision": 0.6538461538461539,
+        "Recall": 0.5,
+        "F1-Score": 0.5666666666666667,
+        "ROC-AUC": 0.8452078328037407
+    }
+}

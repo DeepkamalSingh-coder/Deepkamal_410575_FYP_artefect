@@ -1,0 +1,4 @@
+Model,Best CV ROC-AUC,Best Parameters
+Gradient Boosting,0.8498467618111695,"{'classifier__learning_rate': 0.05, 'classifier__max_depth': 2, 'classifier__n_estimators': 150}"
+Random Forest,0.8464070594117933,"{'classifier__max_depth': 8, 'classifier__min_samples_split': 5, 'classifier__n_estimators': 200}"
+Logistic Regression,0.8461579732983422,{'classifier__C': 5.0}
